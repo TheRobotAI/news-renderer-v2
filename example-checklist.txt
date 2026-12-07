@@ -1,0 +1,49 @@
+NUMBER-VERIFICATION CHECKLIST
+numbers printed: 46  verified: 46  unverified: 0
+
+[x] lead.headline: 26
+[x] lead.headline: 400
+[x] lead.key_facts[0]: 26
+[x] lead.key_facts[1]: 400
+[x] lead.key_facts[1]: 18
+[x] lead.key_facts[1]: 30
+[x] lead.key_facts[2]: 2,000
+[x] secondary[0]: 6
+[x] secondary[0].summary: 2028,
+[x] secondary[1]: 71%
+[x] secondary[1].summary: 48
+[x] secondary[2]: $4.2bn
+[x] secondary[3]: 2030
+[x] secondary[3]: $9bn
+[x] secondary[3].summary: 27
+[x] secondary[4]: 12,000
+[x] secondary[4].summary: 2
+[x] secondary[5]: 3
+[x] secondary[5].summary: 94
+[x] briefs[0]: 14
+[x] briefs[1]: 312
+[x] briefs[1]: 208
+[x] briefs[2]: 2
+[x] briefs[3]: 5
+[x] briefs[4]: 40
+[x] briefs[5]: 3,000
+[x] briefs[6]: 80,000
+[x] briefs[7]: 40
+[x] briefs[8]: 50
+[x] briefs[9]: 120
+[x] briefs[10]: 41
+[x] briefs[11]: 6
+[x] briefs[12]: 9
+[x] briefs[13]: 8,500
+[x] briefs[14]: 3
+[x] briefs[15]: 51%
+[x] briefs[16]: 92%
+[x] briefs[17]: 2 million
+[x] briefs[18]: 1.2 million
+[x] briefs[19]: 400
+[x] briefs[20]: 12
+[x] briefs[21]: $15bn
+[x] day_numbers[0]: 26
+[x] day_numbers[1]: $4.2bn
+[x] day_numbers[2]: 71%
+[x] day_numbers[3]: 3

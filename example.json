@@ -1,0 +1,264 @@
+{
+ "_comment": "DUMMY EXAMPLE DATA - invented stories for renderer testing only. Never submit as a news entry.",
+ "briefs": [
+  {
+   "headline": "Metro line opens, 14 stations",
+   "region": "ASIA",
+   "source": "Dummy Wire",
+   "status": "CONFIRMED"
+  },
+  {
+   "headline": "Parliament passes budget 312-208",
+   "region": "EUROPE",
+   "source": "Dummy Press",
+   "status": "CONFIRMED"
+  },
+  {
+   "headline": "Hurricane downgraded to cat. 2",
+   "region": "AMERICAS",
+   "source": "Dummy Weather",
+   "status": "OFFICIAL"
+  },
+  {
+   "headline": "Ceasefire talks enter day 5",
+   "region": "MIDDLE EAST",
+   "source": "Dummy Wire",
+   "status": "DEVELOPING"
+  },
+  {
+   "headline": "Reef survey finds 40 species",
+   "region": "OCEANIA",
+   "source": "Dummy Science",
+   "status": "CONFIRMED"
+  },
+  {
+   "headline": "Chip plant hires 3,000 staff",
+   "region": "TECH",
+   "source": "Dummy Tech",
+   "status": "OFFICIAL"
+  },
+  {
+   "headline": "Solar farm powers 80,000 homes",
+   "region": "AFRICA",
+   "source": "Dummy Energy",
+   "status": "CONFIRMED"
+  },
+  {
+   "headline": "Exoplanet found 40 light-years away",
+   "region": "SPACE",
+   "source": "Dummy Space",
+   "status": "CONFIRMED"
+  },
+  {
+   "headline": "Airline orders 50 electric planes",
+   "region": "BUSINESS",
+   "source": "Dummy Markets",
+   "status": "DEVELOPING"
+  },
+  {
+   "headline": "Glacier retreats 120 metres",
+   "region": "CLIMATE",
+   "source": "Dummy Science",
+   "status": "CONFIRMED"
+  },
+  {
+   "headline": "Marathon record falls 41 seconds",
+   "region": "SPORT",
+   "source": "Dummy Sport",
+   "status": "CONFIRMED"
+  },
+  {
+   "headline": "Typhoon landfall, 6 missing",
+   "region": "ASIA",
+   "source": "Dummy Weather",
+   "status": "DEVELOPING"
+  },
+  {
+   "headline": "Museum returns 9 artefacts",
+   "region": "EUROPE",
+   "source": "Dummy Press",
+   "status": "CONFIRMED"
+  },
+  {
+   "headline": "Wildfire burns 8,500 hectares",
+   "region": "AMERICAS",
+   "source": "Dummy Relief",
+   "status": "DEVELOPING"
+  },
+  {
+   "headline": "Port reopens after 3 weeks",
+   "region": "MIDDLE EAST",
+   "source": "Dummy Wire",
+   "status": "CONFIRMED"
+  },
+  {
+   "headline": "Recount confirms 51% win",
+   "region": "OCEANIA",
+   "source": "Dummy Press",
+   "status": "OFFICIAL"
+  },
+  {
+   "headline": "AI model passes 92% audit",
+   "region": "TECH",
+   "source": "Dummy Tech",
+   "status": "DISPUTED"
+  },
+  {
+   "headline": "Vaccine drive hits 2 million",
+   "region": "AFRICA",
+   "source": "Dummy Health",
+   "status": "OFFICIAL"
+  },
+  {
+   "headline": "Fossil dated 1.2 million years",
+   "region": "SCIENCE",
+   "source": "Dummy Science",
+   "status": "CONFIRMED"
+  },
+  {
+   "headline": "Port strike ends, 400 queued",
+   "region": "BUSINESS",
+   "source": "Dummy Markets",
+   "status": "CONFIRMED"
+  },
+  {
+   "headline": "Cars banned on 12 streets",
+   "region": "CLIMATE",
+   "source": "Dummy Press",
+   "status": "SCHEDULED"
+  },
+  {
+   "headline": "Summit sets $15bn aid target",
+   "region": "WORLD",
+   "source": "Dummy Wire",
+   "status": "DEVELOPING"
+  }
+ ],
+ "date_label": "Sunday 6 December 2026",
+ "day_numbers": [
+  {
+   "label": "dummy lead figure",
+   "value": "26"
+  },
+  {
+   "label": "dummy market move",
+   "value": "$4.2bn"
+  },
+  {
+   "label": "dummy turnout",
+   "value": "71%"
+  },
+  {
+   "label": "dummy records set",
+   "value": "3"
+  }
+ ],
+ "lead": {
+  "big_number": "26",
+  "deck": "Invented lead: dominant headline, key facts, chips, drawn scene.",
+  "headline": "Dummy tunnel fire kills 26 as rescue teams reach 400 metres underground",
+  "key_facts": [
+   "26 dummy deaths confirmed",
+   "400 metres cleared by 18:30 UTC",
+   "Second exit for 2,000 workers"
+  ],
+  "region": "ASIA",
+  "scene": "fire",
+  "scene_caption": "DUMMY SCENE - TUNNEL RESCUE",
+  "source": "Dummy Wire",
+  "status": "CONFIRMED",
+  "time_utc": "18:30"
+ },
+ "secondary": [
+  {
+   "headline": "Dummy probe samples asteroid after 6-year flight",
+   "region": "SPACE",
+   "source": "Dummy Space",
+   "status": "OFFICIAL",
+   "summary": "Capsule due back in 2028, agency says.",
+   "time_utc": "09:12"
+  },
+  {
+   "headline": "Dummy republic votes with marbles, turnout hits 71%",
+   "region": "AFRICA",
+   "source": "Dummy Press",
+   "status": "DEVELOPING",
+   "summary": "Results expected within 48 hours.",
+   "time_utc": "15:40"
+  },
+  {
+   "headline": "Dummy index jumps $4.2bn on chip deal",
+   "region": "BUSINESS",
+   "source": "Dummy Markets",
+   "status": "CONFIRMED",
+   "summary": "Third record close this month.",
+   "time_utc": "20:05"
+  },
+  {
+   "headline": "Dummy summit agrees 2030 rail fund of $9bn",
+   "region": "EUROPE",
+   "source": "Dummy Wire",
+   "status": "CONFIRMED",
+   "summary": "27 dummy states sign final text.",
+   "time_utc": "12:00"
+  },
+  {
+   "headline": "Dummy flood displaces 12,000 in delta towns",
+   "region": "CLIMATE",
+   "source": "Dummy Relief",
+   "status": "DEVELOPING",
+   "summary": "River peaks 2 metres above danger line.",
+   "time_utc": "07:25"
+  },
+  {
+   "headline": "Dummy striker scores 3 in final comeback",
+   "region": "SPORT",
+   "source": "Dummy Sport",
+   "status": "CONFIRMED",
+   "summary": "Trophy decided in the 94th minute.",
+   "time_utc": "21:47"
+  }
+ ],
+ "utc_strip": "00:00-23:59 UTC",
+ "verification_note": "DUMMY example - invented stories. Real editions: every story shows source + status; all numbers checked against sources before publication.",
+ "verified_numbers": [
+  "26",
+  "400",
+  "18",
+  "30",
+  "2,000",
+  "6",
+  "2028",
+  "71%",
+  "48",
+  "$4.2bn",
+  "2030",
+  "$9bn",
+  "27",
+  "12,000",
+  "2",
+  "3",
+  "94",
+  "14",
+  "312",
+  "208",
+  "5",
+  "40",
+  "3,000",
+  "80,000",
+  "50",
+  "120",
+  "41",
+  "9",
+  "8,500",
+  "3",
+  "51%",
+  "92%",
+  "2",
+  "1.2",
+  "12",
+  "$15bn",
+  "2 million",
+  "1.2 million"
+ ]
+}
